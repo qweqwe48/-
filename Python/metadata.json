@@ -1,0 +1,345 @@
+{
+  "id": "PY01",
+  "language": "python",
+  "has_defects": true,
+  "context": "Функция сложения двух чисел",
+  "expected_defects": [
+    {
+      "class": "syntax",
+      "location": "line 1",
+      "description": "Пропущено двоеточие после заголовка функции"
+    }
+  ]
+}
+{
+  "id": "PY02",
+  "language": "python",
+  "has_defects": true,
+  "context": "Функция обработки списка данных",
+  "expected_defects": [
+    {
+      "class": "syntax",
+      "location": "line 4",
+      "description": "Переменная factor не определена ни в функции, ни в глобальной области видимости"
+    }
+  ]
+}
+{
+  "id": "PY03",
+  "language": "python",
+  "has_defects": true,
+  "context": "Функция проверки совершеннолетия (порог — 18 лет)",
+  "expected_defects": [
+    {
+      "class": "logic",
+      "location": "line 2",
+      "description": "Использовано строгое неравенство > вместо >=; человек в возрасте ровно 18 лет ошибочно считается несовершеннолетним"
+    }
+  ]
+}
+{
+  "id": "PY04",
+  "language": "python",
+  "has_defects": true,
+  "context": "Функция поиска последнего вхождения элемента",
+  "expected_defects": [
+    {
+      "class": "logic",
+      "location": "line 4",
+      "description": "Условие i < len(arr) - 1 не проверяет последний элемент массива; если target находится в конце, индекс не будет найден"
+    }
+  ]
+}
+{
+  "id": "PY05",
+  "language": "python",
+  "has_defects": true,
+  "context": "Функция вычисления длины строки без пробелов; на вход может подаваться None",
+  "expected_defects": [
+    {
+      "class": "logic",
+      "location": "line 2",
+      "description": "Отсутствует проверка text на None; вызов strip() у None вызовет AttributeError"
+    }
+  ]
+}
+{
+  "id": "PY06",
+  "language": "python",
+  "has_defects": true,
+  "context": "Функция безопасного деления",
+  "expected_defects": [
+    {
+      "class": "exception_handling",
+      "location": "line 4",
+      "description": "Пустой except перехватывает все исключения, включая KeyboardInterrupt и SystemExit; следует указать ZeroDivisionError"
+    }
+  ]
+}
+{
+  "id": "PY07",
+  "language": "python",
+  "has_defects": true,
+  "context": "Функция чтения конфигурационного файла",
+  "expected_defects": [
+    {
+      "class": "exception_handling",
+      "location": "lines 2-4",
+      "description": "Файл не закрывается: при возникновении исключения в f.read() дескриптор останется открытым; следует использовать with open(...)"
+    }
+  ]
+}
+{
+  "id": "PY08",
+  "language": "python",
+  "has_defects": true,
+  "context": "Функция вычисления среднего значения списка",
+  "expected_defects": [
+    {
+      "class": "exception_handling",
+      "location": "line 5",
+      "description": "При пустом списке len(numbers) == 0, возникает ZeroDivisionError; отсутствует проверка на пустоту"
+    }
+  ]
+}
+{
+  "id": "PY09",
+  "language": "python",
+  "has_defects": true,
+  "context": "Функция вычисления арифметического выражения, введённого пользователем",
+  "expected_defects": [
+    {
+      "class": "security",
+      "location": "line 2",
+      "description": "eval() выполняет произвольный код; пользовательский ввод может содержать вредоносные выражения (например, __import__('os').system(...))"
+    }
+  ]
+}
+{
+  "id": "PY10",
+  "language": "python",
+  "has_defects": true,
+  "context": "Функция подключения к базе данных",
+  "expected_defects": [
+    {
+      "class": "security",
+      "location": "line 3",
+      "description": "Пароль жёстко задан в исходном коде; при попадании кода в репозиторий учётные данные становятся общедоступными"
+    }
+  ]
+}
+{
+  "id": "PY11",
+  "language": "python",
+  "has_defects": true,
+  "context": "Функция генерации токена для аутентификации",
+  "expected_defects": [
+    {
+      "class": "security",
+      "location": "line 5",
+      "description": "Модуль random не является криптостойким; для генерации токенов безопасности следует использовать secrets.choice или secrets.token_hex"
+    }
+  ]
+}
+{
+  "id": "PY12",
+  "language": "python",
+  "has_defects": true,
+  "context": "Функция формирования текстового отчёта",
+  "expected_defects": [
+    {
+      "class": "performance",
+      "location": "lines 2-4",
+      "description": "Конкатенация строк в цикле создаёт новый объект на каждой итерации (O(n²)); следует собирать список и использовать ''.join()"
+    }
+  ]
+}
+{
+  "id": "PY13",
+  "language": "python",
+  "has_defects": true,
+  "context": "Функция фильтрации положительных чисел",
+  "expected_defects": [
+    {
+      "class": "performance",
+      "location": "line 4",
+      "description": "Конструкция result = result + [n] создаёт новый список на каждой итерации; следует использовать result.append(n)"
+    }
+  ]
+}
+{
+  "id": "PY14",
+  "language": "python",
+  "has_defects": true,
+  "context": "Функция чтения данных из файла и запроса к БД SQLite",
+  "expected_defects": [
+    {
+      "class": "exception_handling",
+      "location": "line 4",
+      "description": "Отсутствует обработка исключения FileNotFoundError при открытии файла"
+    },
+    {
+      "class": "security",
+      "location": "line 8",
+      "description": "Пользовательский ввод user_id конкатенируется в SQL-запрос без параметризации — уязвимость SQL-инъекции"
+    },
+    {
+      "class": "exception_handling",
+      "location": "lines 4-12",
+      "description": "Файл и соединение с БД не закрываются при возникновении исключения (нет контекстных менеджеров или блоков finally)"
+    }
+  ]
+}
+{
+  "id": "PY15",
+  "language": "python",
+  "has_defects": true,
+  "context": "Функция добавления элемента в список",
+  "expected_defects": [
+    {
+      "class": "logic",
+      "location": "line 1",
+      "description": "Изменяемый аргумент по умолчанию [] создаётся один раз; все вызовы без второго аргумента используют один и тот же список, что приводит к накоплению элементов между вызовами"
+    }
+  ]
+}
+{
+  "id": "PY16",
+  "language": "python",
+  "has_defects": true,
+  "context": "Функция вычисления среднего арифметического двух чисел",
+  "expected_defects": [
+    {
+      "class": "logic",
+      "location": "line 2",
+      "description": "Из-за приоритета операторов вычисляется a + (b / 2) вместо (a + b) / 2; результат неверен для любых a, b, кроме случая a == b/2"
+    }
+  ]
+}
+{
+  "id": "PY17",
+  "language": "python",
+  "has_defects": true,
+  "context": "Функция обработки числового списка",
+  "expected_defects": [
+    {
+      "class": "style",
+      "location": "lines 1-6",
+      "description": "Однобуквенные имена (f, x, y, i) не отражают назначение; отсутствует docstring; функция не имеет аннотаций типов"
+    }
+  ]
+}
+{
+  "id": "PY18",
+  "language": "python",
+  "has_defects": true,
+  "context": "Функции получения имени и email пользователя",
+  "expected_defects": [
+    {
+      "class": "style",
+      "location": "lines 1-10",
+      "description": "Логика проверки на None дублируется в двух функциях; следует вынести в общий вспомогательный метод"
+    }
+  ]
+}
+{
+  "id": "PY19",
+  "language": "python",
+  "has_defects": true,
+  "context": "Функция поиска максимального элемента в списке",
+  "expected_defects": [
+    {
+      "class": "logic",
+      "location": "line 5",
+      "description": "Неверная граница цикла: range(1, len(numbers) - 1) не проверяет последний элемент, что приводит к неверному результату, если максимум находится в конце списка"
+    }
+  ]
+}
+{
+  "id": "PY-20",
+  "language": "python",
+  "has_defects": true,
+  "context": "Функция проверки наличия дубликатов в списке",
+  "expected_defects": [
+    {
+      "class": "performance",
+      "location": "lines 2-5",
+      "description": "Квадратичная сложность O(n^2) при наличии линейного решения через set(items) или collections.Counter; также избыточно проверяется каждая пара дважды"
+    },
+    {
+      "class": "style",
+      "location": "line 2",
+      "description": "Итерация по индексам вместо итерации по элементам (for i in range(len(items))) не соответствует рекомендациям PEP 8"
+    }
+  ]
+}
+{
+  "id": "PY21",
+  "language": "python",
+  "has_defects": false,
+  "context": "Функция вычисления факториала",
+  "expected_defects": []
+}
+{
+  "id": "PY22",
+  "language": "python",
+  "has_defects": false,
+  "context": "Функция фильтрации чётных чисел",
+  "expected_defects": []
+}
+{
+  "id": "PY23",
+  "language": "python",
+  "has_defects": false,
+  "context": "Функция чтения файла",
+  "expected_defects": []
+}
+{
+  "id": "PY24",
+  "language": "python",
+  "has_defects": false,
+  "context": "Функция безопасного деления",
+  "expected_defects": []
+}
+{
+  "id": "PY25",
+  "language": "python",
+  "has_defects": false,
+  "context": "Функция сортировки списка словарей по заданному ключу",
+  "expected_defects": []
+}
+{
+  "id": "PY26",
+  "language": "python",
+  "has_defects": false,
+  "context": "Функция подсчёта частоты слов в тексте",
+  "expected_defects": []
+}
+{
+  "id": "PY27",
+  "language": "python",
+  "has_defects": false,
+  "context": "Функция форматирования данных пользователя",
+  "expected_defects": []
+}
+{
+  "id": "PY28",
+  "language": "python",
+  "has_defects": false,
+  "context": "Функция бинарного поиска в отсортированном списке",
+  "expected_defects": []
+}
+{
+  "id": "PY29",
+  "language": "python",
+  "has_defects": false,
+  "context": "Генератор первых n чисел Фибоначчи",
+  "expected_defects": []
+}
+{
+  "id": "PY30",
+  "language": "python",
+  "has_defects": false,
+  "context": "Класс точки на плоскости с методом вычисления расстояния",
+  "expected_defects": []
+}

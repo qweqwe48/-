@@ -1,0 +1,350 @@
+{
+  "id": "CPP01",
+  "language": "cpp",
+  "has_defects": true,
+  "context": "Простая программа вывода переменной",
+  "expected_defects": [
+    {
+      "class": "syntax",
+      "location": "line 4",
+      "description": "Пропущена точка с запятой после объявления int x = 5"
+    }
+  ]
+}
+{
+  "id": "CPP02",
+  "language": "cpp",
+  "has_defects": true,
+  "context": "Программа вывода суммы двух переменных",
+  "expected_defects": [
+    {
+      "class": "syntax",
+      "location": "line 5",
+      "description": "Переменная b не объявлена; компилятор выдаст ошибку 'b was not declared in this scope'"
+    }
+  ]
+}
+{
+  "id": "CPP03",
+  "language": "cpp",
+  "has_defects": true,
+  "context": "Функция проверки положительности числа",
+  "expected_defects": [
+    {
+      "class": "logic",
+      "location": "line 2",
+      "description": "Условие x >= 0 считает ноль положительным числом; корректное условие — x > 0"
+    }
+  ]
+}
+{
+  "id": "CPP04",
+  "language": "cpp",
+  "has_defects": true,
+  "context": "Функция суммирования элементов массива",
+  "expected_defects": [
+    {
+      "class": "logic",
+      "location": "line 3",
+      "description": "Условие i < n - 1 не обрабатывает последний элемент массива; для массива из одного элемента результат всегда 0"
+    }
+  ]
+}
+{
+  "id": "CPP05",
+  "language": "cpp",
+  "has_defects": true,
+  "context": "Функция поиска максимума из двух чисел",
+  "expected_defects": [
+    {
+      "class": "logic",
+      "location": "lines 2-4",
+      "description": "Условие и возвращаемые значения инвертированы: функция возвращает минимум, а не максимум"
+    }
+  ]
+}
+{
+  "id": "CPP06",
+  "language": "cpp",
+  "has_defects": true,
+  "context": "Функция доступа к элементу вектора по индексу",
+  "expected_defects": [
+    {
+      "class": "exception_handling",
+      "location": "line 4",
+      "description": "operator[] не проверяет границы; при index >= v.size() поведение не определено. Следует использовать v.at(index) или явную проверку"
+    }
+  ]
+}
+{
+  "id": "CPP07",
+  "language": "cpp",
+  "has_defects": true,
+  "context": "Функция создания массива нулей",
+  "expected_defects": [
+    {
+      "class": "exception_handling",
+      "location": "lines 1-7",
+      "description": "Возвращается сырой указатель без указания владельца; вызывающая сторона может забыть вызвать delete[], что приведёт к утечке памяти. Следует использовать std::vector или std::unique_ptr"
+    }
+  ]
+}
+{
+  "id": "CPP08",
+  "language": "cpp",
+  "has_defects": true,
+  "context": "Функция копирования C-строки в динамически выделенный буфер",
+  "expected_defects": [
+    {
+      "class": "logic",
+      "location": "line 5",
+      "description": "Выделяется len байт вместо len + 1, не учитывается завершающий нулевой символ"
+    },
+    {
+      "class": "security",
+      "location": "line 6",
+      "description": "Цикл i <= len записывает len + 1 байт в буфер размером len — переполнение буфера (buffer overflow)"
+    },
+    {
+      "class": "performance",
+      "location": "lines 5-9",
+      "description": "Ручное управление памятью через new без использования std::string или std::unique_ptr; ответственность за освобождение перекладывается на вызывающую сторону"
+    }
+  ]
+}
+{
+  "id": "CPP09",
+  "language": "cpp",
+  "has_defects": true,
+  "context": "Функция чтения имени пользователя",
+  "expected_defects": [
+    {
+      "class": "security",
+      "location": "line 5",
+      "description": "scanf с форматом %s не ограничивает длину ввода; ввод длиннее 31 символа приведёт к переполнению буфера. Следует использовать %31s или std::cin с шириной"
+    }
+  ]
+}
+{
+  "id": "CPP10",
+  "language": "cpp",
+  "has_defects": true,
+  "context": "Функция запроса к БД по имени пользователя",
+  "expected_defects": [
+    {
+      "class": "security",
+      "location": "line 5",
+      "description": "Имя пользователя конкатенируется в SQL-запрос без экранирования; возможна SQL-инъекция (например, username = \"' OR '1'='1\")"
+    }
+  ]
+}
+{
+  "id": "CPP11",
+  "language": "cpp",
+  "has_defects": true,
+  "context": "Функция копирования строки",
+  "expected_defects": [
+    {
+      "class": "security",
+      "location": "line 4",
+      "description": "strcpy не проверяет размер dest; если src длиннее dest, возникает переполнение буфера. Следует использовать strncpy или std::string"
+    }
+  ]
+}
+{
+  "id": "CPP12",
+  "language": "cpp",
+  "has_defects": true,
+  "context": "Функция суммирования элементов вектора",
+  "expected_defects": [
+    {
+      "class": "performance",
+      "location": "line 5",
+      "description": "v.size() вызывается на каждой итерации; хотя современные компиляторы часто оптимизируют это, надёжнее кэшировать размер или использовать range-for"
+    }
+  ]
+}
+{
+  "id": "CPP13",
+  "language": "cpp",
+  "has_defects": true,
+  "context": "Функция чтения содержимого текстового файла",
+  "expected_defects": [
+    {
+      "class": "exception_handling",
+      "location": "line 5",
+      "description": "Не проверяется успешность открытия файла (file.is_open()); при отсутствии файла функция вернёт пустую строку без индикации ошибки"
+    },
+    {
+      "class": "logic",
+      "location": "lines 8-10",
+      "description": "При пустом файле или файле без завершающего перевода строки добавляется лишний символ '\n' в конец содержимого"
+    }
+  ]
+}
+{
+  "id": "CPP14",
+  "language": "cpp",
+  "has_defects": true,
+  "context": "Функция определения знака числа",
+  "expected_defects": [
+    {
+      "class": "logic",
+      "location": "lines 2-3",
+      "description": "Возвращаемые значения инвертированы: для положительного x возвращается -1, для отрицательного — 1"
+    }
+  ]
+}
+{
+  "id": "CPP15",
+  "language": "cpp",
+  "has_defects": true,
+  "context": "Функция вычисления факториала",
+  "expected_defects": [
+    {
+      "class": "logic",
+      "location": "line 4",
+      "description": "При n > 12 результат превышает INT_MAX, возникает знаковое переполнение (undefined behavior); отсутствует проверка диапазона или использование long long"
+    }
+  ]
+}
+{
+  "id": "CPP16",
+  "language": "cpp",
+  "has_defects": true,
+  "context": "Программа со счётчиком вызовов",
+  "expected_defects": [
+    {
+      "class": "style",
+      "location": "line 3",
+      "description": "Глобальная изменяемая переменная counter нарушает инкапсуляцию, затрудняет тестирование и создаёт риск гонок при многопоточности"
+    }
+  ]
+}
+{
+  "id": "CPP17",
+  "language": "cpp",
+  "has_defects": true,
+  "context": "Функция вывода суммы элементов вектора",
+  "expected_defects": [
+    {
+      "class": "style",
+      "location": "lines 4-10",
+      "description": "Однобуквенные имена (f, v, s, x) не отражают назначение; отсутствует комментарий с описанием функции; параметр не помечен const"
+    }
+  ]
+}
+{
+  "id": "CPP18",
+  "language": "cpp",
+  "has_defects": true,
+  "context": "Функция обработки набора строк",
+  "expected_defects": [
+    {
+      "class": "performance",
+      "location": "line 4",
+      "description": "Вектор строк передаётся по значению, что вызывает копирование всех строк; следует использовать const std::vector<std::string>&"
+    }
+  ]
+}
+{
+  "id": "CPP19",
+  "language": "cpp",
+  "has_defects": true,
+  "context": "Функция определения знака целого числа",
+  "expected_defects": [
+    {
+      "class": "logic",
+      "location": "line 6",
+      "description": "Использовано присваивание (=) вместо сравнения (==) в условии; выражение x = 0 всегда ложно, поэтому ветвь никогда не выполняется"
+    },
+    {
+      "class": "style",
+      "location": "line 9",
+      "description": "Избыточная финальная инструкция return 0, недостижимая при корректной логике; свидетельствует о неполном покрытии ветвлений"
+    }
+  ]
+}
+{
+  "id": "CPP20",
+  "language": "cpp",
+  "has_defects": true,
+  "context": "Функция проверки наличия отрицательных чисел в векторе",
+  "expected_defects": [
+    {
+      "class": "logic",
+      "location": "lines 3-8",
+      "description": "Логика инвертирована: функция возвращает false при обнаружении отрицательного числа и true при его отсутствии, что противоречит названию containsNegative"
+    }
+  ]
+}
+{
+  "id": "CPP21",
+  "language": "cpp",
+  "has_defects": false,
+  "context": "Функция суммирования элементов вектора",
+  "expected_defects": []
+}
+{
+  "id": "CPP22",
+  "language": "cpp",
+  "has_defects": false,
+  "context": "Функция проверки наличия дубликатов; копия вектора сделана намеренно, чтобы не изменять исходный",
+  "expected_defects": []
+}
+{
+  "id": "CPP23",
+  "language": "cpp",
+  "has_defects": false,
+  "context": "Функция создания приветствия",
+  "expected_defects": []
+}
+{
+  "id": "CPP24",
+  "language": "cpp",
+  "has_defects": false,
+  "context": "Функция безопасного деления",
+  "expected_defects": []
+}
+{
+  "id": "CPP25",
+  "language": "cpp",
+  "has_defects": false,
+  "context": "Функция чтения файла с обработкой ошибки открытия",
+  "expected_defects": []
+}
+{
+  "id": "CPP26",
+  "language": "cpp",
+  "has_defects": false,
+  "context": "Шаблонная функция поиска максимума в векторе",
+  "expected_defects": []
+}
+{
+  "id": "CPP27",
+  "language": "cpp",
+  "has_defects": false,
+  "context": "Функция приведения строки к верхнему регистру (латиница)",
+  "expected_defects": []
+}
+{
+  "id": "CPP28",
+  "language": "cpp",
+  "has_defects": false,
+  "context": "Функция фильтрации положительных чисел",
+  "expected_defects": []
+}
+{
+  "id": "CPP29",
+  "language": "cpp",
+  "has_defects": false,
+  "context": "Класс пользователя с приватными полями и геттерами",
+  "expected_defects": []
+}
+{
+  "id": "CPP30",
+  "language": "cpp",
+  "has_defects": false,
+  "context": "Функция вычисления среднего значения вектора",
+  "expected_defects": []
+}
