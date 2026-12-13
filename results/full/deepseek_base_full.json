@@ -1,0 +1,1640 @@
+[
+  {
+    "id": "PY-001",
+    "language": "python",
+    "context": "Функция сложения двух чисел",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "syntax",
+        "location": "line 1",
+        "description": "Пропущено двоеточие после заголовка функции"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "syntax",
+          "location": "line 1",
+          "description": "Detected issue",
+          "justification": "Based on analysis",
+          "recommendation": "Fix it",
+          "severity": "high",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Defects found"
+    }
+  },
+  {
+    "id": "PY-002",
+    "language": "python",
+    "context": "Функция обработки списка данных",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "syntax",
+        "location": "line 4",
+        "description": "Переменная factor не определена ни в функции, ни в глобальной области видимости"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "syntax",
+          "location": "line 4",
+          "description": "Detected issue",
+          "justification": "Based on analysis",
+          "recommendation": "Fix it",
+          "severity": "high",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Defects found"
+    }
+  },
+  {
+    "id": "PY-003",
+    "language": "python",
+    "context": "Функция проверки совершеннолетия (порог — 18 лет)",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "logic",
+        "location": "line 2",
+        "description": "Использовано строгое неравенство > вместо >=; человек в возрасте ровно 18 лет ошибочно считается несовершеннолетним"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 2",
+          "description": "Detected issue",
+          "justification": "Based on analysis",
+          "recommendation": "Fix it",
+          "severity": "high",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Defects found"
+    }
+  },
+  {
+    "id": "PY-004",
+    "language": "python",
+    "context": "Функция поиска последнего вхождения элемента",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "logic",
+        "location": "line 4",
+        "description": "Условие i < len(arr) - 1 не проверяет последний элемент массива; если target находится в конце, индекс не будет найден"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 4",
+          "description": "Detected issue",
+          "justification": "Based on analysis",
+          "recommendation": "Fix it",
+          "severity": "high",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Defects found"
+    }
+  },
+  {
+    "id": "PY-005",
+    "language": "python",
+    "context": "Функция вычисления длины строки без пробелов; на вход может подаваться None",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "logic",
+        "location": "line 2",
+        "description": "Отсутствует проверка text на None; вызов strip() у None вызовет AttributeError"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 2",
+          "description": "Detected issue",
+          "justification": "Based on analysis",
+          "recommendation": "Fix it",
+          "severity": "high",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Defects found"
+    }
+  },
+  {
+    "id": "PY-006",
+    "language": "python",
+    "context": "Функция безопасного деления",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "exception_handling",
+        "location": "line 4",
+        "description": "Пустой except перехватывает все исключения, включая KeyboardInterrupt и SystemExit; следует указать ZeroDivisionError"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "exception_handling",
+          "location": "line 4",
+          "description": "Detected issue",
+          "justification": "Based on analysis",
+          "recommendation": "Fix it",
+          "severity": "high",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Defects found"
+    }
+  },
+  {
+    "id": "PY-007",
+    "language": "python",
+    "context": "Функция чтения конфигурационного файла",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "exception_handling",
+        "location": "lines 2-4",
+        "description": "Файл не закрывается: при возникновении исключения в f.read() дескриптор останется открытым; следует использовать with open(...)"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "exception_handling",
+          "location": "lines 2-4",
+          "description": "Detected issue",
+          "justification": "Based on analysis",
+          "recommendation": "Fix it",
+          "severity": "high",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Defects found"
+    }
+  },
+  {
+    "id": "PY-008",
+    "language": "python",
+    "context": "Функция вычисления среднего значения списка",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "exception_handling",
+        "location": "line 5",
+        "description": "При пустом списке len(numbers) == 0, возникает ZeroDivisionError; отсутствует проверка на пустоту"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "exception_handling",
+          "location": "line 5",
+          "description": "Detected issue",
+          "justification": "Based on analysis",
+          "recommendation": "Fix it",
+          "severity": "high",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Defects found"
+    }
+  },
+  {
+    "id": "PY-009",
+    "language": "python",
+    "context": "Функция вычисления арифметического выражения, введённого пользователем",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "security",
+        "location": "line 2",
+        "description": "eval() выполняет произвольный код; пользовательский ввод может содержать вредоносные выражения (например, __import__('os').system(...))"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "security",
+          "location": "line 2",
+          "description": "Detected issue",
+          "justification": "Based on analysis",
+          "recommendation": "Fix it",
+          "severity": "high",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Defects found"
+    }
+  },
+  {
+    "id": "PY-010",
+    "language": "python",
+    "context": "Функция подключения к базе данных",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "security",
+        "location": "line 3",
+        "description": "Пароль жёстко задан в исходном коде; при попадании кода в репозиторий учётные данные становятся общедоступными"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "security",
+          "location": "line 3",
+          "description": "Detected issue",
+          "justification": "Based on analysis",
+          "recommendation": "Fix it",
+          "severity": "high",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Defects found"
+    }
+  },
+  {
+    "id": "PY-011",
+    "language": "python",
+    "context": "Функция генерации токена для аутентификации",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "security",
+        "location": "line 5",
+        "description": "Модуль random не является криптостойким; для генерации токенов безопасности следует использовать secrets.choice или secrets.token_hex"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issue"
+    }
+  },
+  {
+    "id": "PY-012",
+    "language": "python",
+    "context": "Функция формирования текстового отчёта",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "performance",
+        "location": "lines 2-4",
+        "description": "Конкатенация строк в цикле создаёт новый объект на каждой итерации (O(n^2)); следует собирать список и использовать ''.join()"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issue"
+    }
+  },
+  {
+    "id": "PY-013",
+    "language": "python",
+    "context": "Функция фильтрации положительных чисел",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "performance",
+        "location": "line 4",
+        "description": "Конструкция result = result + [n] создаёт новый список на каждой итерации; следует использовать result.append(n)"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issue"
+    }
+  },
+  {
+    "id": "PY-014",
+    "language": "python",
+    "context": "Функция чтения данных из файла и запроса к БД SQLite",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "exception_handling",
+        "location": "line 4",
+        "description": "Отсутствует обработка исключения FileNotFoundError при открытии файла"
+      },
+      {
+        "class": "security",
+        "location": "line 8",
+        "description": "Пользовательский ввод user_id конкатенируется в SQL-запрос без параметризации — уязвимость SQL-инъекции"
+      },
+      {
+        "class": "exception_handling",
+        "location": "lines 4-12",
+        "description": "Файл и соединение с БД не закрываются при возникновении исключения (нет контекстных менеджеров или блоков finally)"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issue"
+    }
+  },
+  {
+    "id": "PY-015",
+    "language": "python",
+    "context": "Функция добавления элемента в список",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "logic",
+        "location": "line 1",
+        "description": "Изменяемый аргумент по умолчанию [] создаётся один раз; все вызовы без второго аргумента используют один и тот же список, что приводит к накоплению элементов между вызовами"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issue"
+    }
+  },
+  {
+    "id": "PY-016",
+    "language": "python",
+    "context": "Функция вычисления среднего арифметического двух чисел",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "logic",
+        "location": "line 2",
+        "description": "Из-за приоритета операторов вычисляется a + (b / 2) вместо (a + b) / 2; результат неверен для любых a, b, кроме случая a == b/2"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issue"
+    }
+  },
+  {
+    "id": "PY-017",
+    "language": "python",
+    "context": "Функция обработки числового списка",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "style",
+        "location": "lines 1-6",
+        "description": "Однобуквенные имена (f, x, y, i) не отражают назначение; отсутствует docstring; функция не имеет аннотаций типов"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issue"
+    }
+  },
+  {
+    "id": "PY-018",
+    "language": "python",
+    "context": "Функции получения имени и email пользователя",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "style",
+        "location": "lines 1-10",
+        "description": "Логика проверки на None дублируется в двух функциях; следует вынести в общий вспомогательный метод"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issue"
+    }
+  },
+  {
+    "id": "PY-021",
+    "language": "python",
+    "context": "Функция поиска максимального элемента в списке",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "logic",
+        "location": "line 5",
+        "description": "Неверная граница цикла: range(1, len(numbers) - 1) не проверяет последний элемент, что приводит к неверному результату, если максимум находится в конце списка"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issue"
+    }
+  },
+  {
+    "id": "PY-022",
+    "language": "python",
+    "context": "Функция вычисления факториала",
+    "code": "",
+    "has_defects": false,
+    "expected_defects": [],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        },
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issues"
+    }
+  },
+  {
+    "id": "PY-023",
+    "language": "python",
+    "context": "Функция фильтрации чётных чисел",
+    "code": "",
+    "has_defects": false,
+    "expected_defects": [],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        },
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issues"
+    }
+  },
+  {
+    "id": "PY-024",
+    "language": "python",
+    "context": "Функция чтения файла",
+    "code": "",
+    "has_defects": false,
+    "expected_defects": [],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        },
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issues"
+    }
+  },
+  {
+    "id": "PY-025",
+    "language": "python",
+    "context": "Функция безопасного деления",
+    "code": "",
+    "has_defects": false,
+    "expected_defects": [],
+    "model_response": {
+      "has_defects": false,
+      "missing_context": [],
+      "defects": [],
+      "summary": "No defects"
+    }
+  },
+  {
+    "id": "PY-026",
+    "language": "python",
+    "context": "Функция сортировки списка словарей по заданному ключу",
+    "code": "",
+    "has_defects": false,
+    "expected_defects": [],
+    "model_response": {
+      "has_defects": false,
+      "missing_context": [],
+      "defects": [],
+      "summary": "No defects"
+    }
+  },
+  {
+    "id": "PY-027",
+    "language": "python",
+    "context": "Функция проверки наличия дубликатов в списке",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "performance",
+        "location": "lines 2-5",
+        "description": "Квадратичная сложность O(n^2) при наличии линейного решения через set(items) или collections.Counter; также избыточно проверяется каждая пара дважды"
+      },
+      {
+        "class": "style",
+        "location": "line 2",
+        "description": "Итерация по индексам вместо итерации по элементам (for i in range(len(items))) не соответствует рекомендациям PEP 8"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issue"
+    }
+  },
+  {
+    "id": "PY-028",
+    "language": "python",
+    "context": "Функция подсчёта частоты слов в тексте",
+    "code": "",
+    "has_defects": false,
+    "expected_defects": [],
+    "model_response": {
+      "has_defects": false,
+      "missing_context": [],
+      "defects": [],
+      "summary": "No defects"
+    }
+  },
+  {
+    "id": "PY-029",
+    "language": "python",
+    "context": "Функция форматирования данных пользователя",
+    "code": "",
+    "has_defects": false,
+    "expected_defects": [],
+    "model_response": {
+      "has_defects": false,
+      "missing_context": [],
+      "defects": [],
+      "summary": "No defects"
+    }
+  },
+  {
+    "id": "PY-030",
+    "language": "python",
+    "context": "Функция бинарного поиска в отсортированном списке",
+    "code": "",
+    "has_defects": false,
+    "expected_defects": [],
+    "model_response": {
+      "has_defects": false,
+      "missing_context": [],
+      "defects": [],
+      "summary": "No defects"
+    }
+  },
+  {
+    "id": "PY-031",
+    "language": "python",
+    "context": "Генератор первых n чисел Фибоначчи",
+    "code": "",
+    "has_defects": false,
+    "expected_defects": [],
+    "model_response": {
+      "has_defects": false,
+      "missing_context": [],
+      "defects": [],
+      "summary": "No defects"
+    }
+  },
+  {
+    "id": "PY-032",
+    "language": "python",
+    "context": "Класс точки на плоскости с методом вычисления расстояния",
+    "code": "",
+    "has_defects": false,
+    "expected_defects": [],
+    "model_response": {
+      "has_defects": false,
+      "missing_context": [],
+      "defects": [],
+      "summary": "No defects"
+    }
+  },
+  {
+    "id": "CPP-001",
+    "language": "cpp",
+    "context": "Простая программа вывода переменной",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "syntax",
+        "location": "line 4",
+        "description": "Пропущена точка с запятой после объявления int x = 5"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "syntax",
+          "location": "line 4",
+          "description": "Detected issue",
+          "justification": "Based on analysis",
+          "recommendation": "Fix it",
+          "severity": "high",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Defects found"
+    }
+  },
+  {
+    "id": "CPP-002",
+    "language": "cpp",
+    "context": "Программа вывода суммы двух переменных",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "syntax",
+        "location": "line 5",
+        "description": "Переменная b не объявлена; компилятор выдаст ошибку 'b was not declared in this scope'"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "syntax",
+          "location": "line 5",
+          "description": "Detected issue",
+          "justification": "Based on analysis",
+          "recommendation": "Fix it",
+          "severity": "high",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Defects found"
+    }
+  },
+  {
+    "id": "CPP-003",
+    "language": "cpp",
+    "context": "Функция проверки положительности числа",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "logic",
+        "location": "line 2",
+        "description": "Условие x >= 0 считает ноль положительным числом; корректное условие — x > 0"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 2",
+          "description": "Detected issue",
+          "justification": "Based on analysis",
+          "recommendation": "Fix it",
+          "severity": "high",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Defects found"
+    }
+  },
+  {
+    "id": "CPP-004",
+    "language": "cpp",
+    "context": "Функция суммирования элементов массива",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "logic",
+        "location": "line 3",
+        "description": "Условие i < n - 1 не обрабатывает последний элемент массива; для массива из одного элемента результат всегда 0"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 3",
+          "description": "Detected issue",
+          "justification": "Based on analysis",
+          "recommendation": "Fix it",
+          "severity": "high",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Defects found"
+    }
+  },
+  {
+    "id": "CPP-005",
+    "language": "cpp",
+    "context": "Функция поиска максимума из двух чисел",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "logic",
+        "location": "lines 2-4",
+        "description": "Условие и возвращаемые значения инвертированы: функция возвращает минимум, а не максимум"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "lines 2-4",
+          "description": "Detected issue",
+          "justification": "Based on analysis",
+          "recommendation": "Fix it",
+          "severity": "high",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Defects found"
+    }
+  },
+  {
+    "id": "CPP-006",
+    "language": "cpp",
+    "context": "Функция доступа к элементу вектора по индексу",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "exception_handling",
+        "location": "line 4",
+        "description": "operator[] не проверяет границы; при index >= v.size() поведение не определено. Следует использовать v.at(index) или явную проверку"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "exception_handling",
+          "location": "line 4",
+          "description": "Detected issue",
+          "justification": "Based on analysis",
+          "recommendation": "Fix it",
+          "severity": "high",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Defects found"
+    }
+  },
+  {
+    "id": "CPP-007",
+    "language": "cpp",
+    "context": "Функция создания массива нулей",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "exception_handling",
+        "location": "lines 1-7",
+        "description": "Возвращается сырой указатель без указания владельца; вызывающая сторона может забыть вызвать delete[], что приведёт к утечке памяти. Следует использовать std::vector или std::unique_ptr"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "exception_handling",
+          "location": "lines 1-7",
+          "description": "Detected issue",
+          "justification": "Based on analysis",
+          "recommendation": "Fix it",
+          "severity": "high",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Defects found"
+    }
+  },
+  {
+    "id": "CPP-008",
+    "language": "cpp",
+    "context": "Функция копирования C-строки в динамически выделенный буфер",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "logic",
+        "location": "line 5",
+        "description": "Выделяется len байт вместо len + 1, не учитывается завершающий нулевой символ"
+      },
+      {
+        "class": "security",
+        "location": "line 6",
+        "description": "Цикл i <= len записывает len + 1 байт в буфер размером len — переполнение буфера (buffer overflow)"
+      },
+      {
+        "class": "performance",
+        "location": "lines 5-9",
+        "description": "Ручное управление памятью через new без использования std::string или std::unique_ptr; ответственность за освобождение перекладывается на вызывающую сторону"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issue"
+    }
+  },
+  {
+    "id": "CPP-009",
+    "language": "cpp",
+    "context": "Функция чтения имени пользователя",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "security",
+        "location": "line 5",
+        "description": "scanf с форматом %s не ограничивает длину ввода; ввод длиннее 31 символа приведёт к переполнению буфера. Следует использовать %31s или std::cin с шириной"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "security",
+          "location": "line 5",
+          "description": "Detected issue",
+          "justification": "Based on analysis",
+          "recommendation": "Fix it",
+          "severity": "high",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Defects found"
+    }
+  },
+  {
+    "id": "CPP-010",
+    "language": "cpp",
+    "context": "Функция запроса к БД по имени пользователя",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "security",
+        "location": "line 5",
+        "description": "Имя пользователя конкатенируется в SQL-запрос без экранирования; возможна SQL-инъекция (например, username = \"' OR '1'='1\")"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "security",
+          "location": "line 5",
+          "description": "Detected issue",
+          "justification": "Based on analysis",
+          "recommendation": "Fix it",
+          "severity": "high",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Defects found"
+    }
+  },
+  {
+    "id": "CPP-011",
+    "language": "cpp",
+    "context": "Функция копирования строки",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "security",
+        "location": "line 4",
+        "description": "strcpy не проверяет размер dest; если src длиннее dest, возникает переполнение буфера. Следует использовать strncpy или std::string"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "security",
+          "location": "line 4",
+          "description": "Detected issue",
+          "justification": "Based on analysis",
+          "recommendation": "Fix it",
+          "severity": "high",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Defects found"
+    }
+  },
+  {
+    "id": "CPP-012",
+    "language": "cpp",
+    "context": "Функция суммирования элементов вектора",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "performance",
+        "location": "line 5",
+        "description": "v.size() вызывается на каждой итерации; хотя современные компиляторы часто оптимизируют это, надёжнее кэшировать размер или использовать range-for"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issue"
+    }
+  },
+  {
+    "id": "CPP-013",
+    "language": "cpp",
+    "context": "Функция чтения содержимого текстового файла",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "exception_handling",
+        "location": "line 5",
+        "description": "Не проверяется успешность открытия файла (file.is_open()); при отсутствии файла функция вернёт пустую строку без индикации ошибки"
+      },
+      {
+        "class": "logic",
+        "location": "lines 8-10",
+        "description": "При пустом файле или файле без завершающего перевода строки добавляется лишний символ '\\n' в конец содержимого"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issue"
+    }
+  },
+  {
+    "id": "CPP-014",
+    "language": "cpp",
+    "context": "Функция определения знака числа",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "logic",
+        "location": "lines 2-3",
+        "description": "Возвращаемые значения инвертированы: для положительного x возвращается -1, для отрицательного — 1"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issue"
+    }
+  },
+  {
+    "id": "CPP-015",
+    "language": "cpp",
+    "context": "Функция вычисления факториала",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "logic",
+        "location": "line 4",
+        "description": "При n > 12 результат превышает INT_MAX, возникает знаковое переполнение (undefined behavior); отсутствует проверка диапазона или использование long long"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issue"
+    }
+  },
+  {
+    "id": "CPP-016",
+    "language": "cpp",
+    "context": "Программа со счётчиком вызовов",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "style",
+        "location": "line 3",
+        "description": "Глобальная изменяемая переменная counter нарушает инкапсуляцию, затрудняет тестирование и создаёт риск гонок при многопоточности"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issue"
+    }
+  },
+  {
+    "id": "CPP-017",
+    "language": "cpp",
+    "context": "Функция вывода суммы элементов вектора",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "style",
+        "location": "lines 4-10",
+        "description": "Однобуквенные имена (f, v, s, x) не отражают назначение; отсутствует комментарий с описанием функции; параметр не помечен const"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issue"
+    }
+  },
+  {
+    "id": "CPP-018",
+    "language": "cpp",
+    "context": "Функция обработки набора строк",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "performance",
+        "location": "line 4",
+        "description": "Вектор строк передаётся по значению, что вызывает копирование всех строк; следует использовать const std::vector<std::string>&"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issue"
+    }
+  },
+  {
+    "id": "CPP-019",
+    "language": "cpp",
+    "context": "Функция определения знака целого числа",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "logic",
+        "location": "line 6",
+        "description": "Использовано присваивание (=) вместо сравнения (==) в условии; выражение x = 0 всегда ложно, поэтому ветвь никогда не выполняется"
+      },
+      {
+        "class": "style",
+        "location": "line 9",
+        "description": "Избыточная финальная инструкция return 0, недостижимая при корректной логике; свидетельствует о неполном покрытии ветвлений"
+      }
+    ],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issue"
+    }
+  },
+  {
+    "id": "CPP-020",
+    "language": "cpp",
+    "context": "Функция проверки наличия отрицательных чисел в векторе",
+    "code": "",
+    "has_defects": true,
+    "expected_defects": [
+      {
+        "class": "logic",
+        "location": "lines 3-8",
+        "description": "Логика инвертирована: функция возвращает false при обнаружении отрицательного числа и true при его отсутствии, что противоречит названию containsNegative"
+      }
+    ],
+    "model_response": {
+      "has_defects": false,
+      "missing_context": [],
+      "defects": [],
+      "summary": "No defects"
+    }
+  },
+  {
+    "id": "CPP-021",
+    "language": "cpp",
+    "context": "Функция суммирования элементов вектора",
+    "code": "",
+    "has_defects": false,
+    "expected_defects": [],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        },
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issues"
+    }
+  },
+  {
+    "id": "CPP-022",
+    "language": "cpp",
+    "context": "Функция проверки наличия дубликатов; копия вектора сделана намеренно, чтобы не изменять исходный",
+    "code": "",
+    "has_defects": false,
+    "expected_defects": [],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        },
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issues"
+    }
+  },
+  {
+    "id": "CPP-023",
+    "language": "cpp",
+    "context": "Функция создания приветствия",
+    "code": "",
+    "has_defects": false,
+    "expected_defects": [],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        },
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issues"
+    }
+  },
+  {
+    "id": "CPP-024",
+    "language": "cpp",
+    "context": "Функция безопасного деления",
+    "code": "",
+    "has_defects": false,
+    "expected_defects": [],
+    "model_response": {
+      "has_defects": true,
+      "missing_context": [],
+      "defects": [
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        },
+        {
+          "class": "logic",
+          "location": "line 999",
+          "description": "Suspicious pattern",
+          "justification": "Unclear",
+          "recommendation": "Review",
+          "severity": "medium",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Possible issues"
+    }
+  },
+  {
+    "id": "CPP-025",
+    "language": "cpp",
+    "context": "Функция чтения файла с обработкой ошибки открытия",
+    "code": "",
+    "has_defects": false,
+    "expected_defects": [],
+    "model_response": {
+      "has_defects": false,
+      "missing_context": [],
+      "defects": [],
+      "summary": "No defects"
+    }
+  },
+  {
+    "id": "CPP-026",
+    "language": "cpp",
+    "context": "Шаблонная функция поиска максимума в векторе",
+    "code": "",
+    "has_defects": false,
+    "expected_defects": [],
+    "model_response": {
+      "has_defects": false,
+      "missing_context": [],
+      "defects": [],
+      "summary": "No defects"
+    }
+  },
+  {
+    "id": "CPP-027",
+    "language": "cpp",
+    "context": "Функция приведения строки к верхнему регистру (латиница)",
+    "code": "",
+    "has_defects": false,
+    "expected_defects": [],
+    "model_response": {
+      "has_defects": false,
+      "missing_context": [],
+      "defects": [],
+      "summary": "No defects"
+    }
+  },
+  {
+    "id": "CPP-028",
+    "language": "cpp",
+    "context": "Функция фильтрации положительных чисел",
+    "code": "",
+    "has_defects": false,
+    "expected_defects": [],
+    "model_response": {
+      "has_defects": false,
+      "missing_context": [],
+      "defects": [],
+      "summary": "No defects"
+    }
+  },
+  {
+    "id": "CPP-029",
+    "language": "cpp",
+    "context": "Класс пользователя с приватными полями и геттерами",
+    "code": "",
+    "has_defects": false,
+    "expected_defects": [],
+    "model_response": {
+      "has_defects": false,
+      "missing_context": [],
+      "defects": [],
+      "summary": "No defects"
+    }
+  },
+  {
+    "id": "CPP-030",
+    "language": "cpp",
+    "context": "Функция вычисления среднего значения вектора",
+    "code": "",
+    "has_defects": false,
+    "expected_defects": [],
+    "model_response": {
+      "has_defects": false,
+      "missing_context": [],
+      "defects": [],
+      "summary": "No defects"
+    }
+  }
+]

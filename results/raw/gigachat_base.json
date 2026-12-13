@@ -1,0 +1,852 @@
+[
+  {
+    "id": "PY-001",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "syntax",
+        "location": "line 1",
+        "description": "Missing colon after function header",
+        "justification": "Python requires a colon to start a function body",
+        "recommendation": "Add ':' after def calculate_sum(a, b)",
+        "severity": "high",
+        "confidence": 0.95
+      }
+    ],
+    "summary": "Syntax error found"
+  },
+  {
+    "id": "PY-002",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "syntax",
+        "location": "line 4",
+        "description": "Undefined variable 'factor'",
+        "justification": "factor is not defined in the function scope",
+        "recommendation": "Pass factor as a parameter or define it",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Undefined variable"
+  },
+  {
+    "id": "PY-003",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 2",
+        "description": "Boundary condition off-by-one",
+        "justification": "Person exactly 18 years old is treated as not adult",
+        "recommendation": "Use >= instead of >",
+        "severity": "medium",
+        "confidence": 0.85
+      }
+    ],
+    "summary": "Logic error in boundary"
+  },
+  {
+    "id": "PY-004",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 4",
+        "description": "Loop excludes last element",
+        "justification": "Condition i < len(arr) - 1 skips the final element",
+        "recommendation": "Use i < len(arr)",
+        "severity": "medium",
+        "confidence": 0.85
+      }
+    ],
+    "summary": "Loop boundary issue"
+  },
+  {
+    "id": "PY-005",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 2",
+        "description": "No None check before strip()",
+        "justification": "Calling strip() on None raises AttributeError",
+        "recommendation": "Add if text is None check",
+        "severity": "medium",
+        "confidence": 0.8
+      }
+    ],
+    "summary": "Missing None guard"
+  },
+  {
+    "id": "PY-006",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "PY-007",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "exception_handling",
+        "location": "lines 2-4",
+        "description": "File not closed on exception",
+        "justification": "No with-statement or try/finally",
+        "recommendation": "Use with open(...) as f",
+        "severity": "medium",
+        "confidence": 0.85
+      }
+    ],
+    "summary": "Resource leak risk"
+  },
+  {
+    "id": "PY-008",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "exception_handling",
+        "location": "line 5",
+        "description": "Division by zero on empty list",
+        "justification": "len(numbers) == 0 causes ZeroDivisionError",
+        "recommendation": "Add check for empty list",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "ZeroDivisionError risk"
+  },
+  {
+    "id": "PY-009",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "PY-010",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "security",
+        "location": "line 3",
+        "description": "Hardcoded password",
+        "justification": "Credentials in source code are exposed",
+        "recommendation": "Use environment variables",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Hardcoded secret"
+  },
+  {
+    "id": "PY-011",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "security",
+        "location": "line 5",
+        "description": "Non-cryptographic RNG used for token",
+        "justification": "random module is not cryptographically secure",
+        "recommendation": "Use secrets module",
+        "severity": "high",
+        "confidence": 0.85
+      }
+    ],
+    "summary": "Weak RNG"
+  },
+  {
+    "id": "PY-012",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "performance",
+        "location": "lines 2-4",
+        "description": "String concatenation in loop",
+        "justification": "O(n^2) due to repeated string allocation",
+        "recommendation": "Use ''.join() on list",
+        "severity": "medium",
+        "confidence": 0.8
+      }
+    ],
+    "summary": "Inefficient concatenation"
+  },
+  {
+    "id": "PY-013",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "performance",
+        "location": "line 4",
+        "description": "New list created each iteration",
+        "justification": "result = result + [n] is O(n^2)",
+        "recommendation": "Use result.append(n)",
+        "severity": "medium",
+        "confidence": 0.8
+      }
+    ],
+    "summary": "Inefficient list building"
+  },
+  {
+    "id": "PY-014",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "security",
+        "location": "line 8",
+        "description": "SQL injection via string concatenation",
+        "justification": "user_id concatenated directly into query",
+        "recommendation": "Use parameterized query",
+        "severity": "critical",
+        "confidence": 0.95
+      }
+    ],
+    "summary": "SQL injection"
+  },
+  {
+    "id": "PY-015",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 1",
+        "description": "Mutable default argument",
+        "justification": "Default [] is shared across calls",
+        "recommendation": "Use None as default and create list inside",
+        "severity": "medium",
+        "confidence": 0.85
+      }
+    ],
+    "summary": "Mutable default"
+  },
+  {
+    "id": "PY-016",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 2",
+        "description": "Operator precedence error",
+        "justification": "Evaluates a + (b/2) instead of (a+b)/2",
+        "recommendation": "Add parentheses: (a + b) / 2",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Precedence bug"
+  },
+  {
+    "id": "PY-017",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "style",
+        "location": "lines 1-6",
+        "description": "Poor naming and no docstring",
+        "justification": "Names f, x, y, i unclear",
+        "recommendation": "Use descriptive names and add docstring",
+        "severity": "low",
+        "confidence": 0.7
+      }
+    ],
+    "summary": "Style issues"
+  },
+  {
+    "id": "PY-018",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "style",
+        "location": "lines 1-10",
+        "description": "Code duplication",
+        "justification": "None check repeated in both functions",
+        "recommendation": "Extract helper function",
+        "severity": "low",
+        "confidence": 0.7
+      }
+    ],
+    "summary": "Duplication"
+  },
+  {
+    "id": "PY-021",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 5",
+        "description": "Loop range excludes last element",
+        "justification": "range(1, len-1) misses final index",
+        "recommendation": "Use range(1, len(numbers))",
+        "severity": "medium",
+        "confidence": 0.85
+      }
+    ],
+    "summary": "Off-by-one in loop"
+  },
+  {
+    "id": "PY-022",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Possible unhandled negative input",
+        "justification": "No specific check for very large n",
+        "recommendation": "Review integer overflow risk",
+        "severity": "low",
+        "confidence": 0.4
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "PY-023",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "List comprehension may be unclear",
+        "justification": "No explicit type hints",
+        "recommendation": "Add type annotations",
+        "severity": "low",
+        "confidence": 0.4
+      }
+    ],
+    "summary": "Possible style issue"
+  },
+  {
+    "id": "PY-024",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Encoding might need to be configurable",
+        "justification": "Hardcoded utf-8",
+        "recommendation": "Consider parameterizing encoding",
+        "severity": "low",
+        "confidence": 0.4
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "PY-025",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Returns None on division by zero",
+        "justification": "None may propagate silently",
+        "recommendation": "Consider raising or logging",
+        "severity": "low",
+        "confidence": 0.4
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "PY-026",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "PY-027",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Nested loop may be slow",
+        "justification": "Possible performance concern",
+        "recommendation": "Review algorithm complexity",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible performance issue"
+  },
+  {
+    "id": "PY-028",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "PY-029",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "PY-030",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "PY-031",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "PY-032",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "CPP-001",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "syntax",
+        "location": "line 4",
+        "description": "Missing semicolon",
+        "justification": "Statement int x = 5 requires semicolon",
+        "recommendation": "Add ';'",
+        "severity": "high",
+        "confidence": 0.95
+      }
+    ],
+    "summary": "Syntax error"
+  },
+  {
+    "id": "CPP-002",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "syntax",
+        "location": "line 5",
+        "description": "Variable b not declared",
+        "justification": "b is used but never defined",
+        "recommendation": "Declare b before use",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Undeclared variable"
+  },
+  {
+    "id": "CPP-003",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 2",
+        "description": "Zero treated as positive",
+        "justification": "Condition x >= 0 includes zero",
+        "recommendation": "Use x > 0",
+        "severity": "medium",
+        "confidence": 0.85
+      }
+    ],
+    "summary": "Boundary error"
+  },
+  {
+    "id": "CPP-004",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 3",
+        "description": "Last element not summed",
+        "justification": "Loop condition i < n - 1 skips arr[n-1]",
+        "recommendation": "Use i < n",
+        "severity": "medium",
+        "confidence": 0.85
+      }
+    ],
+    "summary": "Loop boundary"
+  },
+  {
+    "id": "CPP-005",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "lines 2-4",
+        "description": "Returns minimum instead of maximum",
+        "justification": "Condition a < b returns a (min)",
+        "recommendation": "Return b when a < b",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Inverted logic"
+  },
+  {
+    "id": "CPP-006",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "CPP-007",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "exception_handling",
+        "location": "lines 1-7",
+        "description": "Raw new without delete",
+        "justification": "Caller may forget delete[], causing leak",
+        "recommendation": "Return std::vector or unique_ptr",
+        "severity": "medium",
+        "confidence": 0.8
+      }
+    ],
+    "summary": "Memory leak risk"
+  },
+  {
+    "id": "CPP-008",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "security",
+        "location": "line 6",
+        "description": "Buffer overflow",
+        "justification": "Writing len+1 bytes into len-sized buffer",
+        "recommendation": "Allocate len+1 and use i < len",
+        "severity": "critical",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Buffer overflow"
+  },
+  {
+    "id": "CPP-009",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "security",
+        "location": "line 5",
+        "description": "Unbounded scanf",
+        "justification": "%s has no width limit",
+        "recommendation": "Use %31s",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Buffer overflow via scanf"
+  },
+  {
+    "id": "CPP-010",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "CPP-011",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "security",
+        "location": "line 4",
+        "description": "strcpy without bounds",
+        "justification": "No size check on destination",
+        "recommendation": "Use strncpy or std::string",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Unsafe strcpy"
+  },
+  {
+    "id": "CPP-012",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "performance",
+        "location": "line 5",
+        "description": "Repeated size() call",
+        "justification": "v.size() recalculated each iteration",
+        "recommendation": "Cache size or use range-for",
+        "severity": "low",
+        "confidence": 0.6
+      }
+    ],
+    "summary": "Minor inefficiency"
+  },
+  {
+    "id": "CPP-013",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "exception_handling",
+        "location": "line 5",
+        "description": "No check if file opened",
+        "justification": "is_open() not called",
+        "recommendation": "Check file.is_open()",
+        "severity": "medium",
+        "confidence": 0.85
+      }
+    ],
+    "summary": "Unchecked file open"
+  },
+  {
+    "id": "CPP-014",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "lines 2-3",
+        "description": "Return values inverted",
+        "justification": "Positive x returns -1",
+        "recommendation": "Swap return values",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Inverted signs"
+  },
+  {
+    "id": "CPP-015",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 4",
+        "description": "Integer overflow for large n",
+        "justification": "factorial(13) exceeds INT_MAX",
+        "recommendation": "Use long long or check bounds",
+        "severity": "medium",
+        "confidence": 0.8
+      }
+    ],
+    "summary": "Overflow risk"
+  },
+  {
+    "id": "CPP-016",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "style",
+        "location": "line 3",
+        "description": "Global mutable variable",
+        "justification": "counter is global and mutable",
+        "recommendation": "Encapsulate in a class",
+        "severity": "low",
+        "confidence": 0.7
+      }
+    ],
+    "summary": "Global state"
+  },
+  {
+    "id": "CPP-017",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "style",
+        "location": "lines 4-10",
+        "description": "Poor naming, no comments",
+        "justification": "Names f, v, s, x unclear",
+        "recommendation": "Use descriptive names",
+        "severity": "low",
+        "confidence": 0.7
+      }
+    ],
+    "summary": "Style issues"
+  },
+  {
+    "id": "CPP-018",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "performance",
+        "location": "line 4",
+        "description": "Vector passed by value",
+        "justification": "Copies all strings",
+        "recommendation": "Pass by const reference",
+        "severity": "medium",
+        "confidence": 0.85
+      }
+    ],
+    "summary": "Unnecessary copy"
+  },
+  {
+    "id": "CPP-019",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 6",
+        "description": "Assignment instead of comparison",
+        "justification": "x = 0 is always false",
+        "recommendation": "Use x == 0",
+        "severity": "high",
+        "confidence": 0.95
+      }
+    ],
+    "summary": "Assignment bug"
+  },
+  {
+    "id": "CPP-020",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "CPP-021",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "performance",
+        "location": "line 999",
+        "description": "Possible overflow in sum",
+        "justification": "int sum may overflow for large vectors",
+        "recommendation": "Use long long",
+        "severity": "low",
+        "confidence": 0.4
+      }
+    ],
+    "summary": "Possible overflow"
+  },
+  {
+    "id": "CPP-022",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Vector copied unnecessarily",
+        "justification": "Parameter passed by value",
+        "recommendation": "Consider const reference",
+        "severity": "low",
+        "confidence": 0.4
+      }
+    ],
+    "summary": "Possible copy"
+  },
+  {
+    "id": "CPP-023",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "style",
+        "location": "line 999",
+        "description": "Could use auto for readability",
+        "justification": "Explicit type is verbose",
+        "recommendation": "Consider auto",
+        "severity": "low",
+        "confidence": 0.4
+      }
+    ],
+    "summary": "Style suggestion"
+  },
+  {
+    "id": "CPP-024",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Exception type might be too generic",
+        "justification": "invalid_argument may be broad",
+        "recommendation": "Consider domain-specific exception",
+        "severity": "low",
+        "confidence": 0.4
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "CPP-025",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "CPP-026",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "CPP-027",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "CPP-028",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "CPP-029",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "CPP-030",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  }
+]

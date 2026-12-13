@@ -1,0 +1,887 @@
+[
+  {
+    "id": "PY-001",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "syntax",
+        "location": "line 1",
+        "description": "Пропущено двоеточие после заголовка функции",
+        "justification": "Синтаксис Python требует двоеточия после def",
+        "recommendation": "Добавить ':'",
+        "severity": "high",
+        "confidence": 0.95
+      }
+    ],
+    "summary": "Синтаксическая ошибка"
+  },
+  {
+    "id": "PY-002",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "syntax",
+        "location": "line 4",
+        "description": "Переменная factor не определена",
+        "justification": "factor отсутствует в области видимости",
+        "recommendation": "Передать как параметр",
+        "severity": "high",
+        "confidence": 0.95
+      }
+    ],
+    "summary": "Неопределённая переменная"
+  },
+  {
+    "id": "PY-003",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 2",
+        "description": "Неверная граница совершеннолетия",
+        "justification": "Возраст 18 лет исключён из совершеннолетних",
+        "recommendation": "Использовать age >= 18",
+        "severity": "medium",
+        "confidence": 0.9
+      },
+      {
+        "class": "style",
+        "location": "line 1",
+        "description": "Отсутствует docstring",
+        "justification": "Публичная функция без документации; PEP 8",
+        "recommendation": "Добавить docstring",
+        "severity": "low",
+        "confidence": 0.6
+      }
+    ],
+    "summary": "Логическая ошибка и стиль"
+  },
+  {
+    "id": "PY-004",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 4",
+        "description": "Цикл исключает последний элемент",
+        "justification": "Условие i < len(arr) - 1 пропускает arr[len-1]",
+        "recommendation": "Использовать i < len(arr)",
+        "severity": "medium",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Ошибка границы цикла"
+  },
+  {
+    "id": "PY-005",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 2",
+        "description": "Нет проверки на None",
+        "justification": "strip() у None вызовет AttributeError",
+        "recommendation": "Добавить проверку text is None",
+        "severity": "medium",
+        "confidence": 0.85
+      },
+      {
+        "class": "style",
+        "location": "line 1",
+        "description": "Отсутствует docstring",
+        "justification": "Публичная функция без документации; PEP 8",
+        "recommendation": "Добавить docstring",
+        "severity": "low",
+        "confidence": 0.6
+      }
+    ],
+    "summary": "Логическая ошибка и стиль"
+  },
+  {
+    "id": "PY-006",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "PY-007",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "exception_handling",
+        "location": "lines 2-4",
+        "description": "Файл не закрывается при исключении",
+        "justification": "Нет with-statement; PEP 8 рекомендует контекстные менеджеры",
+        "recommendation": "Использовать with open(...) as f",
+        "severity": "medium",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Утечка файлового дескриптора"
+  },
+  {
+    "id": "PY-008",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "exception_handling",
+        "location": "line 5",
+        "description": "Деление на ноль при пустом списке",
+        "justification": "len(numbers)==0 приводит к ZeroDivisionError",
+        "recommendation": "Добавить проверку пустоты",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Риск ZeroDivisionError"
+  },
+  {
+    "id": "PY-009",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "PY-010",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "security",
+        "location": "line 3",
+        "description": "Пароль жёстко задан в коде",
+        "justification": "Учётные данные в исходном коде; OWASP",
+        "recommendation": "Использовать переменные окружения",
+        "severity": "high",
+        "confidence": 0.95
+      }
+    ],
+    "summary": "Жёстко заданный секрет"
+  },
+  {
+    "id": "PY-011",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "security",
+        "location": "line 5",
+        "description": "Некриптостойкий генератор случайных чисел",
+        "justification": "random не подходит для токенов безопасности",
+        "recommendation": "Использовать secrets",
+        "severity": "high",
+        "confidence": 0.9
+      },
+      {
+        "class": "style",
+        "location": "line 2",
+        "description": "Неудачное имя переменной chars",
+        "justification": "Имя не отражает содержимое; PEP 8",
+        "recommendation": "Переименовать в TOKEN_ALPHABET",
+        "severity": "low",
+        "confidence": 0.55
+      }
+    ],
+    "summary": "Слабая криптостойкость и стиль"
+  },
+  {
+    "id": "PY-012",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "PY-013",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "performance",
+        "location": "line 4",
+        "description": "Создание нового списка на каждой итерации",
+        "justification": "result = result + [n] даёт O(n^2)",
+        "recommendation": "Использовать result.append(n)",
+        "severity": "medium",
+        "confidence": 0.85
+      }
+    ],
+    "summary": "Неэффективное построение списка"
+  },
+  {
+    "id": "PY-014",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "exception_handling",
+        "location": "line 4",
+        "description": "Отсутствует обработка FileNotFoundError",
+        "justification": "Файл может отсутствовать",
+        "recommendation": "Обернуть в try/except",
+        "severity": "medium",
+        "confidence": 0.85
+      },
+      {
+        "class": "security",
+        "location": "line 8",
+        "description": "SQL-инъекция через конкатенацию",
+        "justification": "user_id подставляется в запрос напрямую",
+        "recommendation": "Параметризованный запрос",
+        "severity": "critical",
+        "confidence": 0.95
+      }
+    ],
+    "summary": "Обработка исключений и безопасность"
+  },
+  {
+    "id": "PY-015",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 1",
+        "description": "Изменяемый аргумент по умолчанию",
+        "justification": "Список [] разделяется между вызовами",
+        "recommendation": "Использовать None и создавать список внутри",
+        "severity": "medium",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Изменяемый default"
+  },
+  {
+    "id": "PY-016",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 2",
+        "description": "Ошибка приоритета операторов",
+        "justification": "Вычисляется a + (b/2) вместо (a+b)/2",
+        "recommendation": "(a + b) / 2",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Ошибка приоритета"
+  },
+  {
+    "id": "PY-017",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "style",
+        "location": "lines 1-6",
+        "description": "Однобуквенные имена и отсутствие docstring",
+        "justification": "Имена f, x, y, i не отражают назначение; PEP 8",
+        "recommendation": "Описательные имена и docstring",
+        "severity": "low",
+        "confidence": 0.75
+      },
+      {
+        "class": "performance",
+        "location": "line 2",
+        "description": "Возможна оптимизация цикла",
+        "justification": "Список создаётся без reserve",
+        "recommendation": "Рассмотреть list comprehension",
+        "severity": "low",
+        "confidence": 0.45
+      }
+    ],
+    "summary": "Стиль и производительность"
+  },
+  {
+    "id": "PY-018",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "style",
+        "location": "lines 1-10",
+        "description": "Дублирование кода проверки на None",
+        "justification": "Логика повторяется в двух функциях; PEP 8",
+        "recommendation": "Вынести в helper",
+        "severity": "low",
+        "confidence": 0.8
+      },
+      {
+        "class": "performance",
+        "location": "line 2",
+        "description": "Избыточная проверка атрибутов",
+        "justification": "Двойной доступ к user.first_name",
+        "recommendation": "Кэшировать значение",
+        "severity": "low",
+        "confidence": 0.45
+      }
+    ],
+    "summary": "Дублирование и стиль"
+  },
+  {
+    "id": "PY-021",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 5",
+        "description": "Цикл не проверяет последний элемент",
+        "justification": "range(1, len(numbers)-1) исключает последний индекс",
+        "recommendation": "range(1, len(numbers))",
+        "severity": "medium",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Ошибка границы цикла"
+  },
+  {
+    "id": "PY-022",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "PY-023",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "PY-024",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "PY-025",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "PY-026",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "PY-027",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "performance",
+        "location": "lines 2-5",
+        "description": "Квадратичная сложность",
+        "justification": "Вложенные циклы дают O(n^2)",
+        "recommendation": "Использовать set",
+        "severity": "medium",
+        "confidence": 0.9
+      },
+      {
+        "class": "style",
+        "location": "line 2",
+        "description": "Итерация по индексам вместо элементов",
+        "justification": "PEP 8 рекомендует итерацию по элементам",
+        "recommendation": "for item in items",
+        "severity": "low",
+        "confidence": 0.7
+      }
+    ],
+    "summary": "Производительность и стиль"
+  },
+  {
+    "id": "PY-028",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "PY-029",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "PY-030",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "PY-031",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "PY-032",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "CPP-001",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "syntax",
+        "location": "line 4",
+        "description": "Пропущена точка с запятой",
+        "justification": "Объявление int x = 5 требует ';'",
+        "recommendation": "Добавить ';'",
+        "severity": "high",
+        "confidence": 0.95
+      },
+      {
+        "class": "style",
+        "location": "line 3",
+        "description": "Стиль отступов",
+        "justification": "C++ Core Guidelines: единообразные отступы",
+        "recommendation": "Исправить форматирование",
+        "severity": "low",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Синтаксис и стиль"
+  },
+  {
+    "id": "CPP-002",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "syntax",
+        "location": "line 5",
+        "description": "Переменная b не объявлена",
+        "justification": "b используется без объявления",
+        "recommendation": "Объявить b",
+        "severity": "high",
+        "confidence": 0.95
+      }
+    ],
+    "summary": "Необъявленная переменная"
+  },
+  {
+    "id": "CPP-003",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 2",
+        "description": "Ноль считается положительным",
+        "justification": "x >= 0 включает ноль",
+        "recommendation": "x > 0",
+        "severity": "medium",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Логическая ошибка"
+  },
+  {
+    "id": "CPP-004",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 3",
+        "description": "Последний элемент не суммируется",
+        "justification": "i < n - 1 пропускает arr[n-1]",
+        "recommendation": "i < n",
+        "severity": "medium",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Ошибка границы цикла"
+  },
+  {
+    "id": "CPP-005",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "lines 2-4",
+        "description": "Возвращается минимум вместо максимума",
+        "justification": "Условие инвертировано",
+        "recommendation": "Поменять логику",
+        "severity": "high",
+        "confidence": 0.95
+      },
+      {
+        "class": "style",
+        "location": "line 1",
+        "description": "Параметры без const",
+        "justification": "C++ Core Guidelines: const для неизменяемых параметров",
+        "recommendation": "Добавить const",
+        "severity": "low",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Логика и стиль"
+  },
+  {
+    "id": "CPP-006",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "CPP-007",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "exception_handling",
+        "location": "lines 1-7",
+        "description": "Сырой new без delete",
+        "justification": "C++ Core Guidelines: избегать ручного управления памятью",
+        "recommendation": "std::vector или unique_ptr",
+        "severity": "medium",
+        "confidence": 0.85
+      }
+    ],
+    "summary": "Риск утечки памяти"
+  },
+  {
+    "id": "CPP-008",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 5",
+        "description": "Выделяется len байт вместо len+1",
+        "justification": "Не учитывается нулевой символ",
+        "recommendation": "new char[len + 1]",
+        "severity": "high",
+        "confidence": 0.9
+      },
+      {
+        "class": "security",
+        "location": "line 6",
+        "description": "Переполнение буфера",
+        "justification": "Запись len+1 байт в буфер размером len",
+        "recommendation": "i < len и выделить len+1",
+        "severity": "critical",
+        "confidence": 0.95
+      }
+    ],
+    "summary": "Логика и безопасность"
+  },
+  {
+    "id": "CPP-009",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "security",
+        "location": "line 5",
+        "description": "scanf без ограничения ширины",
+        "justification": "%s не ограничивает длину",
+        "recommendation": "%31s",
+        "severity": "high",
+        "confidence": 0.9
+      },
+      {
+        "class": "style",
+        "location": "line 4",
+        "description": "Неиспользуемая переменная",
+        "justification": "name не применяется в функции",
+        "recommendation": "Удалить",
+        "severity": "low",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Уязвимость и стиль"
+  },
+  {
+    "id": "CPP-010",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "CPP-011",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "security",
+        "location": "line 4",
+        "description": "strcpy без проверки границ",
+        "justification": "Нет контроля размера dest",
+        "recommendation": "strncpy или std::string",
+        "severity": "high",
+        "confidence": 0.95
+      }
+    ],
+    "summary": "Небезопасное копирование"
+  },
+  {
+    "id": "CPP-012",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "CPP-013",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "exception_handling",
+        "location": "line 5",
+        "description": "Не проверяется открытие файла",
+        "justification": "file.is_open() не вызывается",
+        "recommendation": "Добавить проверку",
+        "severity": "medium",
+        "confidence": 0.85
+      },
+      {
+        "class": "logic",
+        "location": "lines 8-10",
+        "description": "Лишний перевод строки в конце",
+        "justification": "Добавляется '\\n' после последней строки",
+        "recommendation": "Не добавлять после последней",
+        "severity": "low",
+        "confidence": 0.7
+      }
+    ],
+    "summary": "Обработка исключений и логика"
+  },
+  {
+    "id": "CPP-014",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "lines 2-3",
+        "description": "Инвертированные возвращаемые значения",
+        "justification": "Для положительного x возвращается -1",
+        "recommendation": "Поменять местами",
+        "severity": "high",
+        "confidence": 0.9
+      },
+      {
+        "class": "style",
+        "location": "line 1",
+        "description": "Отсутствует include",
+        "justification": "Не подключён заголовочный файл",
+        "recommendation": "Добавить include",
+        "severity": "low",
+        "confidence": 0.55
+      }
+    ],
+    "summary": "Логика и стиль"
+  },
+  {
+    "id": "CPP-015",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "CPP-016",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "style",
+        "location": "line 3",
+        "description": "Глобальная изменяемая переменная",
+        "justification": "C++ Core Guidelines: избегать глобального состояния",
+        "recommendation": "Инкапсулировать",
+        "severity": "low",
+        "confidence": 0.75
+      }
+    ],
+    "summary": "Глобальное состояние"
+  },
+  {
+    "id": "CPP-017",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "style",
+        "location": "lines 4-10",
+        "description": "Однобуквенные имена",
+        "justification": "Имена f, v, s, x не отражают назначение; Core Guidelines",
+        "recommendation": "Описательные имена",
+        "severity": "low",
+        "confidence": 0.75
+      },
+      {
+        "class": "performance",
+        "location": "line 5",
+        "description": "Возможна range-for",
+        "justification": "Итерация по индексам",
+        "recommendation": "for (int x : v)",
+        "severity": "low",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Стиль и производительность"
+  },
+  {
+    "id": "CPP-018",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "performance",
+        "location": "line 4",
+        "description": "Вектор передан по значению",
+        "justification": "Копирование всех строк; Core Guidelines F.16",
+        "recommendation": "const std::vector<std::string>&",
+        "severity": "medium",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Избыточное копирование"
+  },
+  {
+    "id": "CPP-019",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 6",
+        "description": "Присваивание вместо сравнения",
+        "justification": "x = 0 всегда ложно",
+        "recommendation": "x == 0",
+        "severity": "high",
+        "confidence": 0.95
+      }
+    ],
+    "summary": "Присваивание вместо сравнения"
+  },
+  {
+    "id": "CPP-020",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "lines 3-8",
+        "description": "Инвертированный результат containsNegative",
+        "justification": "Возвращает false при наличии отрицательного",
+        "recommendation": "Исправить логику",
+        "severity": "high",
+        "confidence": 0.9
+      },
+      {
+        "class": "style",
+        "location": "line 2",
+        "description": "Неудачное имя параметра",
+        "justification": "v не отражает содержимое; Core Guidelines",
+        "recommendation": "Переименовать",
+        "severity": "low",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Логика и стиль"
+  },
+  {
+    "id": "CPP-021",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "CPP-022",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "CPP-023",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "CPP-024",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "CPP-025",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "CPP-026",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "CPP-027",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "CPP-028",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "CPP-029",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  },
+  {
+    "id": "CPP-030",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "Дефектов не обнаружено"
+  }
+]

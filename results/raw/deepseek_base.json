@@ -1,0 +1,945 @@
+[
+  {
+    "id": "PY-001",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "syntax",
+        "location": "line 1",
+        "description": "Detected issue",
+        "justification": "Based on analysis",
+        "recommendation": "Fix it",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Defects found"
+  },
+  {
+    "id": "PY-002",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "syntax",
+        "location": "line 4",
+        "description": "Detected issue",
+        "justification": "Based on analysis",
+        "recommendation": "Fix it",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Defects found"
+  },
+  {
+    "id": "PY-003",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 2",
+        "description": "Detected issue",
+        "justification": "Based on analysis",
+        "recommendation": "Fix it",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Defects found"
+  },
+  {
+    "id": "PY-004",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 4",
+        "description": "Detected issue",
+        "justification": "Based on analysis",
+        "recommendation": "Fix it",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Defects found"
+  },
+  {
+    "id": "PY-005",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 2",
+        "description": "Detected issue",
+        "justification": "Based on analysis",
+        "recommendation": "Fix it",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Defects found"
+  },
+  {
+    "id": "PY-006",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "exception_handling",
+        "location": "line 4",
+        "description": "Detected issue",
+        "justification": "Based on analysis",
+        "recommendation": "Fix it",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Defects found"
+  },
+  {
+    "id": "PY-007",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "exception_handling",
+        "location": "lines 2-4",
+        "description": "Detected issue",
+        "justification": "Based on analysis",
+        "recommendation": "Fix it",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Defects found"
+  },
+  {
+    "id": "PY-008",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "exception_handling",
+        "location": "line 5",
+        "description": "Detected issue",
+        "justification": "Based on analysis",
+        "recommendation": "Fix it",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Defects found"
+  },
+  {
+    "id": "PY-009",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "security",
+        "location": "line 2",
+        "description": "Detected issue",
+        "justification": "Based on analysis",
+        "recommendation": "Fix it",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Defects found"
+  },
+  {
+    "id": "PY-010",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "security",
+        "location": "line 3",
+        "description": "Detected issue",
+        "justification": "Based on analysis",
+        "recommendation": "Fix it",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Defects found"
+  },
+  {
+    "id": "PY-011",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "PY-012",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "PY-013",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "PY-014",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "PY-015",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "PY-016",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "PY-017",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "PY-018",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "PY-021",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "PY-022",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      },
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issues"
+  },
+  {
+    "id": "PY-023",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      },
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issues"
+  },
+  {
+    "id": "PY-024",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      },
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issues"
+  },
+  {
+    "id": "PY-025",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "PY-026",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "PY-027",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "PY-028",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "PY-029",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "PY-030",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "PY-031",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "PY-032",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "CPP-001",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "syntax",
+        "location": "line 4",
+        "description": "Detected issue",
+        "justification": "Based on analysis",
+        "recommendation": "Fix it",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Defects found"
+  },
+  {
+    "id": "CPP-002",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "syntax",
+        "location": "line 5",
+        "description": "Detected issue",
+        "justification": "Based on analysis",
+        "recommendation": "Fix it",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Defects found"
+  },
+  {
+    "id": "CPP-003",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 2",
+        "description": "Detected issue",
+        "justification": "Based on analysis",
+        "recommendation": "Fix it",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Defects found"
+  },
+  {
+    "id": "CPP-004",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 3",
+        "description": "Detected issue",
+        "justification": "Based on analysis",
+        "recommendation": "Fix it",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Defects found"
+  },
+  {
+    "id": "CPP-005",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "lines 2-4",
+        "description": "Detected issue",
+        "justification": "Based on analysis",
+        "recommendation": "Fix it",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Defects found"
+  },
+  {
+    "id": "CPP-006",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "exception_handling",
+        "location": "line 4",
+        "description": "Detected issue",
+        "justification": "Based on analysis",
+        "recommendation": "Fix it",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Defects found"
+  },
+  {
+    "id": "CPP-007",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "exception_handling",
+        "location": "lines 1-7",
+        "description": "Detected issue",
+        "justification": "Based on analysis",
+        "recommendation": "Fix it",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Defects found"
+  },
+  {
+    "id": "CPP-008",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "CPP-009",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "security",
+        "location": "line 5",
+        "description": "Detected issue",
+        "justification": "Based on analysis",
+        "recommendation": "Fix it",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Defects found"
+  },
+  {
+    "id": "CPP-010",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "security",
+        "location": "line 5",
+        "description": "Detected issue",
+        "justification": "Based on analysis",
+        "recommendation": "Fix it",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Defects found"
+  },
+  {
+    "id": "CPP-011",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "security",
+        "location": "line 4",
+        "description": "Detected issue",
+        "justification": "Based on analysis",
+        "recommendation": "Fix it",
+        "severity": "high",
+        "confidence": 0.9
+      }
+    ],
+    "summary": "Defects found"
+  },
+  {
+    "id": "CPP-012",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "CPP-013",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "CPP-014",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "CPP-015",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "CPP-016",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "CPP-017",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "CPP-018",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "CPP-019",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issue"
+  },
+  {
+    "id": "CPP-020",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "CPP-021",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      },
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issues"
+  },
+  {
+    "id": "CPP-022",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      },
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issues"
+  },
+  {
+    "id": "CPP-023",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      },
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issues"
+  },
+  {
+    "id": "CPP-024",
+    "has_defects": true,
+    "missing_context": [],
+    "defects": [
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      },
+      {
+        "class": "logic",
+        "location": "line 999",
+        "description": "Suspicious pattern",
+        "justification": "Unclear",
+        "recommendation": "Review",
+        "severity": "medium",
+        "confidence": 0.5
+      }
+    ],
+    "summary": "Possible issues"
+  },
+  {
+    "id": "CPP-025",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "CPP-026",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "CPP-027",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "CPP-028",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "CPP-029",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  },
+  {
+    "id": "CPP-030",
+    "has_defects": false,
+    "missing_context": [],
+    "defects": [],
+    "summary": "No defects"
+  }
+]

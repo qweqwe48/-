@@ -1,0 +1,86 @@
+{
+  "summary": {
+    "examples_total": 60,
+    "defects_expected": 47,
+    "defects_detected": 49,
+    "tp": 33,
+    "fp": 16,
+    "fn": 14,
+    "recall": 0.7021,
+    "precision": 0.6735,
+    "f1": 0.6875,
+    "false_positive_rate_examples": 0.15,
+    "control_group_size": 20,
+    "control_with_false_positives": 3,
+    "automation_parsed_ratio": 1.0,
+    "automation_all_fields_ratio": 0.4
+  },
+  "per_class": {
+    "syntax": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0
+    },
+    "logic": {
+      "tp": 12,
+      "fp": 3,
+      "fn": 3,
+      "recall": 0.8,
+      "precision": 0.8,
+      "f1": 0.8
+    },
+    "exception_handling": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 4,
+      "recall": 0.5,
+      "precision": 1.0,
+      "f1": 0.6667
+    },
+    "security": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 2,
+      "recall": 0.75,
+      "precision": 1.0,
+      "f1": 0.8571
+    },
+    "performance": {
+      "tp": 3,
+      "fp": 4,
+      "fn": 3,
+      "recall": 0.5,
+      "precision": 0.4286,
+      "f1": 0.4615
+    },
+    "style": {
+      "tp": 4,
+      "fp": 9,
+      "fn": 2,
+      "recall": 0.6667,
+      "precision": 0.3077,
+      "f1": 0.4211
+    }
+  },
+  "per_language": {
+    "python": {
+      "tp": 17,
+      "fp": 8,
+      "fn": 6,
+      "recall": 0.7391,
+      "precision": 0.68,
+      "f1": 0.7083
+    },
+    "cpp": {
+      "tp": 16,
+      "fp": 8,
+      "fn": 8,
+      "recall": 0.6667,
+      "precision": 0.6667,
+      "f1": 0.6667
+    }
+  }
+}
